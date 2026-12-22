@@ -1,0 +1,1 @@
+import java.util.*; public class WrapperDemo {public static void main(String[]a){try(Scanner s=new Scanner(System.in)){System.out.print("Inteiro: ");int numero=s.nextInt();Integer wrapper=Integer.valueOf(numero);System.out.println("primitivo="+numero+", wrapper="+wrapper);}}}
