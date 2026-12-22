@@ -1,0 +1,1 @@
+import java.util.*; public class Media { public static void main(String[] a){try(Scanner s=new Scanner(System.in)){double total=0;for(int i=1;i<=4;i++){System.out.print("Nota "+i+": ");total+=s.nextDouble();}System.out.printf("Média: %.2f%n",total/4);}} }

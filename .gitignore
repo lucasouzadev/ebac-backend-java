@@ -1,0 +1,11 @@
+# Java e Maven
+target/
+out/
+*.class
+
+# IDEs
+.idea/
+.vscode/
+
+# Variáveis de ambiente
+.env

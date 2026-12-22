@@ -1,0 +1,1 @@
+import java.util.*; public class Boletim {public static void main(String[]a){try(Scanner s=new Scanner(System.in)){double t=0;for(int i=1;i<=4;i++){System.out.print("Nota "+i+": ");t+=s.nextDouble();}double m=t/4;System.out.printf("Média %.2f — %s%n",m,m>=7?"Aprovado":m>=5?"Recuperação":"Reprovado");}}}
